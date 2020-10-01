@@ -1,5 +1,3 @@
-# Workstation Setup
-
 Now that you're ready to get `hacking`, you need all the software set up on your machine. A lot of things are up to personal preference, but here are the basic things you'll need:
 
 1. Text editor: This is where you'll be typing in code. It's all up to personal preference, unless you're using nodepad. Just don't. Here are the big ones:
